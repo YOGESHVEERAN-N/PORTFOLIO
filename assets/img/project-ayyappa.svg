@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Stylised preview mockup of the Ayyappa Scale Co. product catalogue and enquiry website with an illustrated industrial platform scale">
+  <defs>
+    <radialGradient id="sGlow" cx=".12" cy=".08" r=".9">
+      <stop offset="0" stop-color="#563054"/>
+      <stop offset=".55" stop-color="#2E1A2E"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </radialGradient>
+    <radialGradient id="sGlow2" cx=".95" cy=".9" r=".6">
+      <stop offset="0" stop-color="#7D4A78" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#7D4A78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".5" stop-color="#D2A7C8"/>
+      <stop offset="1" stop-color="#A56B9F"/>
+    </linearGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7D4A78"/>
+      <stop offset=".55" stop-color="#563054"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </linearGradient>
+    <linearGradient id="boxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D2A7C8"/>
+      <stop offset=".55" stop-color="#A56B9F"/>
+      <stop offset="1" stop-color="#563054"/>
+    </linearGradient>
+    <pattern id="sDots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#D2A7C8" opacity=".32"/>
+    </pattern>
+    <clipPath id="sWinClip">
+      <rect x="64" y="78" width="1072" height="680" rx="30"/>
+    </clipPath>
+    <filter id="sWinShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#140A14" flood-opacity=".55"/>
+    </filter>
+    <filter id="sChipShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#140A14" flood-opacity=".5"/>
+    </filter>
+    <filter id="sSoftShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#2E1A2E" flood-opacity=".22"/>
+    </filter>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="1200" height="820" fill="url(#sGlow)"/>
+  <rect width="1200" height="820" fill="url(#sGlow2)"/>
+  <rect x="0" y="470" width="560" height="350" fill="url(#sDots)"/>
+  <circle cx="104" cy="178" r="180" fill="none" stroke="#A56B9F" stroke-width="1.5" opacity=".38"/>
+  <circle cx="104" cy="178" r="244" fill="none" stroke="#D2A7C8" stroke-width="1.5" opacity=".14"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g filter="url(#sWinShadow)">
+      <rect x="64" y="78" width="1072" height="680" rx="30" fill="#F2E4F3"/>
+    </g>
+
+    <g clip-path="url(#sWinClip)">
+      <!-- browser chrome -->
+      <rect x="64" y="78" width="1072" height="52" fill="#D2A7C8" opacity=".38"/>
+      <circle cx="98" cy="104" r="6" fill="#7D4A78"/>
+      <circle cx="118" cy="104" r="6" fill="#A56B9F"/>
+      <circle cx="138" cy="104" r="6" fill="#D2A7C8"/>
+      <rect x="392" y="92" width="368" height="25" rx="12.5" fill="#F2E4F3" opacity=".82"/>
+      <rect x="410" y="100" width="9" height="8" rx="2" fill="none" stroke="#563054" stroke-width="1.6"/>
+      <path d="M412 100v-2.5a2.5 2.5 0 0 1 5 0V100" fill="none" stroke="#563054" stroke-width="1.6"/>
+      <text x="430" y="109" font-size="12" font-weight="700" fill="#563054">ayyappa-scale.in / products</text>
+
+      <!-- website header -->
+      <rect x="64" y="130" width="1072" height="58" fill="#F2E4F3"/>
+      <line x1="64" y1="188" x2="1136" y2="188" stroke="#D2A7C8" stroke-width="1.5"/>
+      <rect x="94" y="143" width="34" height="34" rx="11" fill="#7D4A78"/>
+      <path d="M111 151v18M102 158h18M102 158a9 9 0 0 0 9 7M120 158a9 9 0 0 1-9 7" fill="none" stroke="#F2E4F3" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="140" y="167" font-size="21" font-weight="700" letter-spacing="-.4" fill="#2E1A2E">Ayyappa Scale Co.</text>
+      <g font-size="12" font-weight="700" fill="#563054">
+        <text x="658" y="163">Home</text>
+        <text x="720" y="163" fill="#2E1A2E">Products</text>
+        <circle cx="748" cy="173" r="2.5" fill="#7D4A78"/>
+        <text x="790" y="163">Quote</text>
+        <text x="850" y="163">Account</text>
+      </g>
+      <rect x="958" y="143" width="142" height="36" rx="18" fill="#2E1A2E"/>
+      <text x="1029" y="166" font-size="12" font-weight="700" fill="#F2E4F3" text-anchor="middle">Get a quote ↗</text>
+
+      <!-- hero copy -->
+      <text x="96" y="228" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#7D4A78">INDUSTRIAL WEIGHING SOLUTIONS</text>
+      <text x="94" y="286" font-size="50" font-weight="700" letter-spacing="-1.6" fill="#2E1A2E">Weighing solutions</text>
+      <text x="94" y="340" font-size="50" font-weight="700" letter-spacing="-1.6" fill="#2E1A2E">for <tspan fill="#7D4A78">every scale.</tspan></text>
+      <text x="96" y="376" font-size="13.5" fill="#563054">Precision industrial scales, built for accuracy and</text>
+      <text x="96" y="396" font-size="13.5" fill="#563054">engineered to last — from milligrams to tonnes.</text>
+      <rect x="96" y="420" width="172" height="44" rx="22" fill="#2E1A2E"/>
+      <text x="182" y="447" font-size="12.5" font-weight="700" fill="#F2E4F3" text-anchor="middle">Explore products →</text>
+      <rect x="282" y="420" width="150" height="44" rx="22" fill="none" stroke="#2E1A2E" stroke-width="1.5"/>
+      <text x="357" y="447" font-size="12.5" font-weight="700" fill="#2E1A2E" text-anchor="middle">Get a quote</text>
+
+      <!-- hero illustration: platform scale -->
+      <g filter="url(#sSoftShadow)">
+        <rect x="680" y="206" width="428" height="272" rx="136" fill="#D2A7C8" opacity=".42"/>
+        <circle cx="1026" cy="256" r="34" fill="none" stroke="#A56B9F" stroke-width="1.5" stroke-dasharray="4 7"/>
+        <circle cx="716" cy="430" r="18" fill="#7D4A78" opacity=".7"/>
+        <!-- floor shadow -->
+        <ellipse cx="898" cy="450" rx="154" ry="18" fill="#563054" opacity=".24"/>
+        <!-- base -->
+        <rect x="766" y="416" width="252" height="30" rx="15" fill="url(#steelSide)"/>
+        <rect x="754" y="398" width="276" height="30" rx="15" fill="url(#steelTop)"/>
+        <path d="M776 407h150" stroke="#F2E4F3" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        <!-- column -->
+        <rect x="958" y="306" width="22" height="96" rx="11" fill="url(#steelSide)"/>
+        <rect x="962" y="312" width="5" height="72" rx="2.5" fill="#F2E4F3" opacity=".35"/>
+        <!-- indicator head -->
+        <rect x="896" y="244" width="146" height="84" rx="22" fill="#2E1A2E"/>
+        <rect x="912" y="258" width="114" height="42" rx="11" fill="#563054"/>
+        <text x="969" y="286" font-size="19" font-weight="700" fill="#F2E4F3" text-anchor="middle">1250.0 kg</text>
+        <circle cx="924" cy="314" r="5" fill="#7D4A78"/>
+        <circle cx="942" cy="314" r="5" fill="#A56B9F"/>
+        <rect x="964" y="309" width="48" height="10" rx="5" fill="#7D4A78"/>
+        <!-- weight on platform -->
+        <rect x="800" y="344" width="114" height="58" rx="15" fill="url(#boxGrad)"/>
+        <rect x="814" y="356" width="36" height="7" rx="3.5" fill="#F2E4F3" opacity=".65"/>
+        <path d="M842 344v-12a15 15 0 0 1 30 0v12" fill="none" stroke="#563054" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="878" cy="378" r="10" fill="#2E1A2E" opacity=".25"/>
+        <!-- sparkle -->
+        <path d="M1064 352c2 11 6 15 17 17-11 2-15 6-17 17-2-11-6-15-17-17 11-2 15-6 17-17Z" fill="#7D4A78"/>
+      </g>
+
+      <!-- product cards -->
+      <g>
+        <rect x="96" y="504" width="320" height="226" rx="24" fill="#F2E4F3" stroke="#D2A7C8" stroke-width="1.5"/>
+        <rect x="112" y="520" width="288" height="114" rx="17" fill="#D2A7C8" opacity=".3"/>
+        <rect x="196" y="596" width="120" height="16" rx="8" fill="url(#steelSide)"/>
+        <rect x="188" y="586" width="136" height="14" rx="7" fill="url(#steelTop)"/>
+        <rect x="282" y="552" width="10" height="38" rx="5" fill="#563054"/>
+        <rect x="258" y="540" width="58" height="28" rx="9" fill="#2E1A2E"/>
+        <rect x="264" y="545" width="38" height="12" rx="4" fill="#7D4A78"/>
+        <rect x="216" y="566" width="44" height="22" rx="6" fill="url(#boxGrad)"/>
+        <text x="112" y="668" font-size="16" font-weight="700" fill="#2E1A2E">Industrial Platform Scale</text>
+        <text x="112" y="688" font-size="11.5" fill="#563054">Floor weighing · heavy duty</text>
+        <rect x="316" y="672" width="84" height="30" rx="15" fill="#2E1A2E"/>
+        <text x="358" y="691" font-size="11" font-weight="700" fill="#F2E4F3" text-anchor="middle">Enquire →</text>
+      </g>
+      <g>
+        <rect x="440" y="504" width="320" height="226" rx="24" fill="#F2E4F3" stroke="#D2A7C8" stroke-width="1.5"/>
+        <rect x="456" y="520" width="288" height="114" rx="17" fill="#D2A7C8" opacity=".3"/>
+        <circle cx="600" cy="545" r="11" fill="none" stroke="#563054" stroke-width="5"/>
+        <path d="M600 556v12" stroke="#563054" stroke-width="6"/>
+        <rect x="566" y="566" width="68" height="46" rx="14" fill="#2E1A2E"/>
+        <rect x="576" y="575" width="48" height="20" rx="6" fill="#7D4A78"/>
+        <path d="M600 612v8M588 620h24" stroke="#563054" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="662" cy="590" r="21" fill="url(#boxGrad)"/>
+        <text x="456" y="668" font-size="16" font-weight="700" fill="#2E1A2E">Heavy-Duty Crane Scale</text>
+        <text x="456" y="688" font-size="11.5" fill="#563054">Overhead weighing · high capacity</text>
+        <rect x="660" y="672" width="84" height="30" rx="15" fill="#2E1A2E"/>
+        <text x="702" y="691" font-size="11" font-weight="700" fill="#F2E4F3" text-anchor="middle">Enquire →</text>
+      </g>
+      <g>
+        <rect x="784" y="504" width="320" height="226" rx="24" fill="#F2E4F3" stroke="#D2A7C8" stroke-width="1.5"/>
+        <rect x="800" y="520" width="288" height="114" rx="17" fill="#D2A7C8" opacity=".3"/>
+        <rect x="868" y="592" width="152" height="18" rx="9" fill="url(#steelSide)"/>
+        <rect x="858" y="580" width="172" height="16" rx="8" fill="url(#steelTop)"/>
+        <rect x="906" y="554" width="76" height="30" rx="10" fill="#563054"/>
+        <rect x="916" y="562" width="56" height="14" rx="5" fill="#D2A7C8"/>
+        <rect x="938" y="536" width="14" height="26" rx="5" fill="#7D4A78"/>
+        <circle cx="1010" cy="566" r="15" fill="url(#boxGrad)"/>
+        <text x="800" y="668" font-size="16" font-weight="700" fill="#2E1A2E">Precision Bench Scale</text>
+        <text x="800" y="688" font-size="11.5" fill="#563054">Compact · lab-grade accuracy</text>
+        <rect x="1004" y="672" width="84" height="30" rx="15" fill="#2E1A2E"/>
+        <text x="1046" y="691" font-size="11" font-weight="700" fill="#F2E4F3" text-anchor="middle">Enquire →</text>
+      </g>
+    </g>
+    <rect x="64" y="78" width="1072" height="680" rx="30" fill="none" stroke="#D2A7C8" stroke-width="1.5" opacity=".5"/>
+
+    <!-- floating chips -->
+    <g filter="url(#sChipShadow)">
+      <rect x="826" y="42" width="324" height="58" rx="29" fill="#D2A7C8" stroke="#563054" stroke-width="1.5"/>
+      <circle cx="858" cy="71" r="15" fill="#2E1A2E"/>
+      <path d="M851 71l5 5 9-10" fill="none" stroke="#F2E4F3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="882" y="76" font-size="13.5" font-weight="700" fill="#2E1A2E">Catalogue · Quotes · Accounts</text>
+    </g>
+    <g filter="url(#sChipShadow)">
+      <rect x="820" y="736" width="318" height="58" rx="29" fill="#563054" stroke="#A56B9F" stroke-width="1.5"/>
+      <circle cx="852" cy="765" r="15" fill="#A56B9F"/>
+      <path d="M845 765l5 5 9-10" fill="none" stroke="#2E1A2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="876" y="770" font-size="13.5" font-weight="700" fill="#F2E4F3">Flask + SQLite admin</text>
+    </g>
+
+    <!-- corner caption -->
+    <rect x="42" y="30" width="176" height="32" rx="16" fill="none" stroke="#D2A7C8" stroke-width="1.5" opacity=".7"/>
+    <text x="130" y="51" font-size="11" font-weight="700" letter-spacing="1.8" fill="#D2A7C8" text-anchor="middle">CASE STUDY · 02</text>
+    <text x="42" y="790" font-size="11" font-weight="700" letter-spacing="1.8" fill="#D2A7C8">PRODUCT PREVIEW · AYYAPPA SCALE CO.</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 130" role="img" aria-label="Glossy three-dimensional database stack">
+  <defs>
+    <linearGradient id="bTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".5" stop-color="#D2A7C8"/>
+      <stop offset="1" stop-color="#A56B9F"/>
+    </linearGradient>
+    <linearGradient id="bSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7D4A78"/>
+      <stop offset=".45" stop-color="#563054"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </linearGradient>
+    <linearGradient id="bRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset="1" stop-color="#A56B9F"/>
+    </linearGradient>
+    <radialGradient id="bOrb" cx=".32" cy=".28" r=".8">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".42" stop-color="#D2A7C8"/>
+      <stop offset=".8" stop-color="#A56B9F"/>
+      <stop offset="1" stop-color="#563054"/>
+    </radialGradient>
+    <filter id="bShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2E1A2E" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="100" cy="117" rx="54" ry="8" fill="#2E1A2E" opacity=".22"/>
+  <g filter="url(#bShadow)">
+    <!-- bottom disc -->
+    <path d="M52 82 v17 a48 18 0 0 0 96 0 V82 Z" fill="url(#bSide)"/>
+    <ellipse cx="100" cy="82" rx="48" ry="18" fill="url(#bTop)"/>
+    <path d="M61 91 a40 13 0 0 0 34 12" fill="none" stroke="#F2E4F3" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+    <!-- middle disc -->
+    <path d="M52 61 v17 a48 18 0 0 0 96 0 V61 Z" fill="url(#bSide)"/>
+    <ellipse cx="100" cy="61" rx="48" ry="18" fill="url(#bTop)"/>
+    <path d="M61 70 a40 13 0 0 0 34 12" fill="none" stroke="#F2E4F3" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+    <!-- top disc -->
+    <path d="M52 40 v17 a48 18 0 0 0 96 0 V40 Z" fill="url(#bSide)"/>
+    <ellipse cx="100" cy="40" rx="48" ry="18" fill="url(#bTop)"/>
+    <ellipse cx="100" cy="39" rx="38" ry="13" fill="none" stroke="#F2E4F3" stroke-width="2.5" opacity=".55"/>
+    <ellipse cx="87" cy="34" rx="18" ry="5" fill="#F2E4F3" opacity=".55" transform="rotate(-4 87 34)"/>
+    <!-- floating nodes -->
+    <circle cx="164" cy="87" r="12" fill="url(#bOrb)"/>
+    <ellipse cx="160" cy="82" rx="4" ry="2.5" fill="#F2E4F3" opacity=".8" transform="rotate(-28 160 82)"/>
+    <circle cx="38" cy="54" r="7" fill="url(#bOrb)"/>
+    <circle cx="158" cy="42" r="4.5" fill="url(#bRim)"/>
+  </g>
+</svg>

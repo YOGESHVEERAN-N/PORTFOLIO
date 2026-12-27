@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 130" role="img" aria-label="Glossy three-dimensional AI sparkle">
+  <defs>
+    <linearGradient id="aTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".45" stop-color="#D2A7C8"/>
+      <stop offset="1" stop-color="#A56B9F"/>
+    </linearGradient>
+    <linearGradient id="aSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7D4A78"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </linearGradient>
+    <linearGradient id="aRing" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A56B9F"/>
+      <stop offset=".5" stop-color="#F2E4F3"/>
+      <stop offset="1" stop-color="#7D4A78"/>
+    </linearGradient>
+    <radialGradient id="aOrb" cx=".32" cy=".28" r=".8">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".42" stop-color="#D2A7C8"/>
+      <stop offset=".8" stop-color="#A56B9F"/>
+      <stop offset="1" stop-color="#563054"/>
+    </radialGradient>
+    <filter id="aShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2E1A2E" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="100" cy="117" rx="48" ry="8" fill="#2E1A2E" opacity=".22"/>
+  <g filter="url(#aShadow)">
+    <!-- orbit ring behind -->
+    <ellipse cx="100" cy="67" rx="80" ry="27" fill="none" stroke="url(#aRing)" stroke-width="4" opacity=".7" transform="rotate(-17 100 67)"/>
+    <!-- extruded sparkle body -->
+    <path d="M100 8 C106 38 124 55 158 64 C124 73 106 90 100 122 C94 90 76 73 42 64 C76 55 94 38 100 8 Z" fill="url(#aSide)" stroke="url(#aSide)" stroke-width="7" stroke-linejoin="round" transform="translate(8 9)"/>
+    <!-- glossy face -->
+    <path d="M100 8 C106 38 124 55 158 64 C124 73 106 90 100 122 C94 90 76 73 42 64 C76 55 94 38 100 8 Z" fill="url(#aTop)" stroke="url(#aTop)" stroke-width="7" stroke-linejoin="round"/>
+    <!-- specular highlights -->
+    <path d="M97 24 C92 43 82 54 65 61" fill="none" stroke="#F2E4F3" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+    <path d="M124 78 C130 85 136 92 143 100" fill="none" stroke="#563054" stroke-width="4" stroke-linecap="round" opacity=".28"/>
+    <!-- small companion star -->
+    <path d="M48 22 C50 32 54 36 64 38 C54 40 50 44 48 54 C46 44 42 40 32 38 C42 36 46 32 48 22 Z" fill="url(#aTop)"/>
+    <!-- orb on orbit -->
+    <circle cx="169" cy="42" r="10" fill="url(#aOrb)"/>
+    <ellipse cx="166" cy="38" rx="3.5" ry="2.2" fill="#F2E4F3" opacity=".8" transform="rotate(-28 166 38)"/>
+  </g>
+</svg>

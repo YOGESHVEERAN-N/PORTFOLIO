@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Open project slot poster with a large glossy plus sign and the words Your project next">
+  <defs>
+    <radialGradient id="oGlow" cx=".16" cy=".12" r=".95">
+      <stop offset="0" stop-color="#563054"/>
+      <stop offset=".52" stop-color="#2E1A2E"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </radialGradient>
+    <radialGradient id="oGlow2" cx=".82" cy=".52" r=".52">
+      <stop offset="0" stop-color="#7D4A78" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#7D4A78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".46" stop-color="#D2A7C8"/>
+      <stop offset="1" stop-color="#A56B9F"/>
+    </linearGradient>
+    <linearGradient id="oSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7D4A78"/>
+      <stop offset="1" stop-color="#2E1A2E"/>
+    </linearGradient>
+    <radialGradient id="oOrb" cx=".33" cy=".28" r=".8">
+      <stop offset="0" stop-color="#F2E4F3"/>
+      <stop offset=".42" stop-color="#D2A7C8"/>
+      <stop offset=".8" stop-color="#A56B9F"/>
+      <stop offset="1" stop-color="#563054"/>
+    </radialGradient>
+    <linearGradient id="oFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2A7C8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#D2A7C8" stop-opacity=".05"/>
+    </linearGradient>
+    <pattern id="oDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#D2A7C8" opacity=".3"/>
+    </pattern>
+    <filter id="oShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#140A14" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="820" fill="url(#oGlow)"/>
+  <rect width="1200" height="820" fill="url(#oGlow2)"/>
+  <rect x="640" y="0" width="560" height="820" fill="url(#oDots)"/>
+  <text x="1150" y="792" font-size="188" font-weight="900" letter-spacing="-8" fill="none" stroke="#A56B9F" stroke-width="1.5" opacity=".45" text-anchor="end" font-family="Arial Black, Arial, sans-serif">03</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- eyebrow -->
+    <rect x="70" y="62" width="212" height="38" rx="19" fill="none" stroke="#D2A7C8" stroke-width="1.5"/>
+    <circle cx="94" cy="81" r="5" fill="#A56B9F"/>
+    <text x="110" y="86" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#D2A7C8">OPEN SLOT · PROJECT 03</text>
+
+    <!-- giant headline -->
+    <text x="64" y="238" font-size="112" font-weight="900" letter-spacing="-5" fill="#F2E4F3">YOUR</text>
+    <text x="64" y="346" font-size="112" font-weight="900" letter-spacing="-5" fill="#F2E4F3">PROJECT</text>
+    <text x="64" y="460" font-size="112" font-weight="900" letter-spacing="-5" fill="none" stroke="#D2A7C8" stroke-width="2.5">NEXT?</text>
+
+    <text x="70" y="526" font-size="16" fill="#D2A7C8">A case study waiting to be designed, built and shipped.</text>
+    <text x="70" y="552" font-size="13" font-weight="700" letter-spacing="1.2" fill="#F2E4F3">WEBSITES · SAAS PLATFORMS · AI WORKFLOWS · BUG FIXES</text>
+
+    <!-- CTA pill -->
+    <rect x="70" y="604" width="232" height="56" rx="28" fill="#D2A7C8"/>
+    <text x="186" y="638" font-size="13.5" font-weight="700" letter-spacing="1" fill="#2E1A2E" text-anchor="middle">START A PROJECT ↗</text>
+
+    <!-- divider + footer line -->
+    <line x1="70" y1="712" x2="1130" y2="712" stroke="#D2A7C8" stroke-width="1.5" opacity=".3"/>
+    <text x="70" y="754" font-size="12" font-weight="700" letter-spacing="1.8" fill="#D2A7C8">YOGESHVEERAN · FULL-STACK WEB DEVELOPER</text>
+    <text x="1130" y="754" font-size="12" font-weight="700" letter-spacing="1.8" fill="#D2A7C8" text-anchor="end">NEXT CASE STUDY · RESERVED FOR YOU</text>
+
+    <!-- illustration -->
+    <g filter="url(#oShadow)">
+      <circle cx="872" cy="390" r="236" fill="none" stroke="#A56B9F" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round"/>
+      <circle cx="872" cy="390" r="184" fill="#F2E4F3" opacity=".06"/>
+      <circle cx="872" cy="390" r="184" fill="none" stroke="#D2A7C8" stroke-width="1.5" opacity=".35"/>
+      <!-- glossy extruded plus -->
+      <g transform="translate(872 390) rotate(10)">
+        <g transform="translate(14 18)" opacity=".95">
+          <rect x="-142" y="-42" width="284" height="84" rx="42" fill="url(#oSide)"/>
+          <rect x="-42" y="-142" width="84" height="284" rx="42" fill="url(#oSide)"/>
+        </g>
+        <rect x="-142" y="-42" width="284" height="84" rx="42" fill="url(#oTop)"/>
+        <rect x="-42" y="-142" width="84" height="284" rx="42" fill="url(#oTop)"/>
+        <!-- specular highlights -->
+        <path d="M-112 -18H92" stroke="#F2E4F3" stroke-width="11" stroke-linecap="round" opacity=".62"/>
+        <path d="M-22 -108V-74" stroke="#F2E4F3" stroke-width="11" stroke-linecap="round" opacity=".62"/>
+        <path d="M44 92l56 0" stroke="#563054" stroke-width="7" stroke-linecap="round" opacity=".25"/>
+        <path d="M20 -60l26 -24" stroke="#563054" stroke-width="7" stroke-linecap="round" opacity=".2"/>
+      </g>
+      <!-- orbit orbs -->
+      <circle cx="1048" cy="208" r="22" fill="url(#oOrb)"/>
+      <ellipse cx="1041" cy="200" rx="8" ry="5" fill="#F2E4F3" opacity=".8" transform="rotate(-28 1041 200)"/>
+      <circle cx="684" cy="570" r="14" fill="url(#oOrb)"/>
+      <circle cx="1070" cy="590" r="8" fill="#A56B9F"/>
+      <!-- sparkles -->
+      <path d="M654 198c3 17 9 23 26 26-17 3-23 9-26 26-3-17-9-23-26-26 17-3 23-9 26-26Z" fill="#D2A7C8"/>
+      <path d="M1112 466c2 10 6 14 16 16-10 2-14 6-16 16-2-10-6-14-16-16 10-2 14-6 16-16Z" fill="#F2E4F3"/>
+    </g>
+  </g>
+</svg>
